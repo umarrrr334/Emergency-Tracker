@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+asyncpg
+psycopg2-binary
+transformers[torch]
+python-multipart
+websockets
+python-dotenv
+httpx
